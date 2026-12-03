@@ -22,8 +22,8 @@
   <a href="https://www.npmjs.com/package/@allons-y/eleventy-plugin-netlify-data-store">
     <img src="https://img.shields.io/npm/dw/@allons-y/eleventy-plugin-netlify-data-store.svg" alt="NPM downloads" height="20" />
   </a>
-  <a href="https://github.com/allonsy-studio/eleventy-plugin-netlify-data-store/actions/workflows/testing.yml">
-    <img src="https://github.com/allonsy-studio/eleventy-plugin-netlify-data-store/actions/workflows/testing.yml/badge.svg?branch=main" alt="Tests" height="20" />
+  <a href="https://github.com/allonsy-studio/eleventy-plugin-netlify-data-store/actions">
+    <img src="https://img.shields.io/github/check-runs/allonsy-studio/eleventy-plugin-netlify-data-store/main" alt="Checks" height="20" />
   </a>
   <a href="https://github.com/allonsy-studio/eleventy-plugin-netlify-data-store/blob/main/LICENSE">
     <img src="https://img.shields.io/github/license/allonsy-studio/eleventy-plugin-netlify-data-store.svg" alt="License" height="20" />
